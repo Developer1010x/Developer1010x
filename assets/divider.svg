@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="presentation">
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#8FB7FF" stop-opacity="0"/><stop offset=".5" stop-color="#7BC043"/><stop offset="1" stop-color="#8FB7FF" stop-opacity="0"/></linearGradient></defs>
+  <style>.f{stroke-dasharray:4 12;animation:f 1.8s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+  <path class="f" d="M0 6H1200" stroke="url(#g)" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

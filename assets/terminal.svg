@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-label="Terminal: AI Engineer who also carries the pager. Interests: agents, protocols, compilers, kernels, infrastructure. Principle: measure it, state the limits, then ship it.">
+  <style>text{font:17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.l{animation:in .4s ease both}@keyframes in{from{opacity:0;transform:translateX(-8px)}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+  <rect width="720" height="280" rx="14" fill="#0A0F14"/>
+  <path d="M0 14A14 14 0 0 1 14 0H706A14 14 0 0 1 720 14V44H0Z" fill="#1B2633"/>
+  <circle cx="24" cy="22" r="6" fill="#FF5F57"/><circle cx="46" cy="22" r="6" fill="#FEBC2E"/><circle cx="68" cy="22" r="6" fill="#28C840"/>
+  <text x="360" y="28" fill="#9AA7B4" text-anchor="middle" style="font-size:13px">prajwall@bengaluru: ~</text>
+  <text class="l" style="animation-delay:0.30s" x="34" y="86" fill="#B9F36C">$ whoami</text>
+  <text class="l" style="animation-delay:0.85s" x="34" y="118" fill="#D7DEE5">AI Engineer who also carries the pager</text>
+  <text class="l" style="animation-delay:1.40s" x="34" y="150" fill="#B9F36C">$ ls ~/interests</text>
+  <text class="l" style="animation-delay:1.95s" x="34" y="182" fill="#D7DEE5">agents/  protocols/  compilers/  kernels/  infra/</text>
+  <text class="l" style="animation-delay:2.50s" x="34" y="214" fill="#B9F36C">$ cat principles.txt</text>
+  <text class="l" style="animation-delay:3.05s" x="34" y="246" fill="#D7DEE5">Measure it. State the limits. Then ship it.</text>
+</svg>
