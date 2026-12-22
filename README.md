@@ -1,27 +1,71 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="S. Prajwall Narayana: AI systems, backend and infrastructure. I build AI systems and run what I ship." width="100%">
+<img src="assets/banner.svg" alt="Narayana. Prajwall Narayana. I build AI systems. I run what I ship." width="100%">
 
-**AI Engineer** · LLM systems, backend and platform · Bengaluru, India
+<br>
 
-[Portfolio](https://sprajwallnarayana.vercel.app) · [Research](https://sprajwallnarayana.vercel.app/#research) · [Email](mailto:sprajwalln@gmail.com)
+<a href="https://sprajwallnarayana.vercel.app"><img src="https://img.shields.io/badge/Portfolio-DCB870?style=for-the-badge&logo=vercel&logoColor=08090B" alt="Portfolio"></a> <a href="https://scholar.google.com/citations?user=Hh93Y2kAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-7FD6FF?style=for-the-badge&logo=googlescholar&logoColor=08090B" alt="Google Scholar"></a> <a href="https://orcid.org/0009-0007-7350-0056"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=08090B" alt="ORCID"></a> <a href="https://huggingface.co/Developer1010x"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=08090B" alt="Hugging Face"></a> <a href="mailto:sprajwalln@gmail.com"><img src="https://img.shields.io/badge/Email-F6F7F3?style=for-the-badge&logo=maildotru&logoColor=08090B" alt="Email"></a>
+
+<img src="https://skillicons.dev/icons?i=py,rust,pytorch,fastapi,postgres,docker,kubernetes,ansible,linux,githubactions&theme=dark" alt="Python, Rust, PyTorch, FastAPI, PostgreSQL, Docker, Kubernetes, Ansible, Linux, GitHub Actions">
 
 </div>
 
 I build LLM systems and the infrastructure that runs them. Until November 2026 I was an AI Engineer on the founding team at Colligence Research, where I built multi-agent workflows over MCP and owned CI/CD, infrastructure as code with OpenTofu and Ansible, monitoring and incident response.
 
+**Open to AI platform and infrastructure roles:** [sprajwalln@gmail.com](mailto:sprajwalln@gmail.com)
+
 ## Selected projects
 
-| Project | What it is |
-| --- | --- |
-| [**OpenPlay**](https://github.com/Developer1010x/open-play) | Screen casting in Rust, built with other contributors. Linux sender and receiver, v0.2.0. Early stage: a cast between two separate machines is not yet confirmed |
-| [**k8s-manifest-llm**](https://github.com/Developer1010x/k8s-manifest-llm) | LoRA fine-tune that turns English into Kubernetes manifests: 23% to 56% fully correct on 192 held-out prompts, with the regressions written up |
-| [**paged-attention-engine**](https://github.com/Developer1010x/paged-attention-engine) | Small LLM inference engine with PagedAttention and continuous batching: 1.9x the throughput of static batching for the same KV-cache memory (GPT-2 small, on a laptop) |
-| [**colbert-rag**](https://github.com/Developer1010x/colbert-rag) | ColBERT late interaction and PLAID search: SciFact nDCG@10 0.692 (paper 0.693) |
-| [**deepfake-detector**](https://github.com/Developer1010x/deepfake-detector) | Can a detector learn without labelled fakes? NumPy signal processing, explanation maps, and an honest account of where it fails |
-| [**Audier**](https://github.com/Developer1010x/audiobook-reader) | Private, local-first reader and audiobook player. [Download](https://github.com/Developer1010x/audiobook-reader/releases/latest) for macOS, Windows and Linux |
+<div align="center">
 
-More, including GPT, LoRA, FlashAttention and autodiff implementations, under [repositories](https://github.com/Developer1010x?tab=repositories).
+<a href="https://github.com/Developer1010x/k8s-manifest-llm"><img src="assets/card-k8s-manifest-llm.svg" alt="k8s-manifest-llm: turns English into Kubernetes manifests. A LoRA fine-tune raised fully correct answers from 22.9% to 56.2% on 192 unseen prompts." width="410"></a>
+<a href="https://github.com/Developer1010x/paged-attention-engine"><img src="assets/card-paged-attention-engine.svg" alt="paged-attention-engine: a small LLM inference engine. 450 against 237 tokens per second for static batching with the same cache memory, GPT-2 small on a laptop." width="410"></a>
+<a href="https://github.com/Developer1010x/colbert-rag"><img src="assets/card-colbert-rag.svg" alt="colbert-rag: ColBERT retrieval. SciFact nDCG@10 of 0.692, against 0.693 in the paper." width="410"></a>
+<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-open-play.svg" alt="OpenPlay: casts a Linux screen over WebRTC, in Rust, built with other contributors. Version 0.2.0, early stage." width="410"></a>
+<a href="https://github.com/Developer1010x/deepfake-detector"><img src="assets/card-deepfake-detector.svg" alt="deepfake-detector: trained without labelled fakes, with explanation maps and its limits shown." width="410"></a>
+<a href="https://github.com/Developer1010x/audiobook-reader"><img src="assets/card-audiobook-reader.svg" alt="Audier: a private audiobook reader for macOS, Windows and Linux. Version 2.1.0." width="410"></a>
+
+</div>
+
+The speeds were measured with GPT-2 small on a laptop. OpenPlay is early: a cast between two separate machines is not yet confirmed.
+
+**Try the model:** [k8s-manifest-llm on Hugging Face](https://huggingface.co/Developer1010x/k8s-manifest-llm-1.5b), with a beginner's guide.
+
+**Arogya-Sathi**, my final-year project, is an offline healthcare assistant that explains medical reports in the patient's own language. It took third place at the college project showcase. The code is private until the paper is published; [see how it works](https://sprajwallnarayana.vercel.app/#project-arogya-sathi).
+
+### Audier reading *Frankenstein* aloud
+
+<div align="center">
+
+<a href="https://github.com/Developer1010x/audiobook-reader"><img src="https://raw.githubusercontent.com/Developer1010x/audiobook-reader/main/docs/screenshots/read-aloud.gif" alt="Audier reads a page of Frankenstein aloud and highlights each sentence as it is spoken" width="720"></a>
+
+[Download for macOS, Windows and Linux](https://github.com/Developer1010x/audiobook-reader/releases/latest)
+
+</div>
+
+## New: use these yourself
+
+| I want to... | Repository |
+| --- | --- |
+| **Learn** PyTorch from the first tensor, with exercises that check themselves | [learn-pytorch-ml](https://github.com/Developer1010x/learn-pytorch-ml) |
+| **Train** a model on my own CSV, with checks for data leaks | [ml-on-your-data](https://github.com/Developer1010x/ml-on-your-data) |
+| **Find** the most tangled code in a project | [code-hotspots](https://github.com/Developer1010x/code-hotspots) |
+| **Know** whether a failed CI job was my code or the infrastructure | [ci-triage](https://github.com/Developer1010x/ci-triage) |
+| **Route** requests across several LLM servers | [llm-gateway](https://github.com/Developer1010x/llm-gateway) |
+| **See** Raft survive crashes and network faults in simulation | [raft-sim-kv](https://github.com/Developer1010x/raft-sim-kv) |
+
+Also built from the papers: [Transformer](https://github.com/Developer1010x/attention-is-all-you-need) · [GPT](https://github.com/Developer1010x/gpt-from-scratch) · [LoRA and QLoRA](https://github.com/Developer1010x/lora-qlora-from-scratch) · [FlashAttention](https://github.com/Developer1010x/flash-attention-from-scratch) · [autodiff](https://github.com/Developer1010x/tensorgrad)
+
+## What didn't work
+
+I publish the results that went against me too.
+
+| Project | What went wrong |
+| --- | --- |
+| [k8s-manifest-llm](https://github.com/Developer1010x/k8s-manifest-llm#failure-analysis) | Fine-tuning broke one way of asking for a namespace: 23 of 31 right before, 0 of 31 after |
+| [deepfake-detector](https://github.com/Developer1010x/deepfake-detector#results) | On images from outside my own data it scored 0.329 AUC, worse than guessing (0.5) |
+| [code-hotspots](https://github.com/Developer1010x/code-hotspots) | Its ranking did not beat sorting files by length: 0.63 against 0.66 |
+| [ml-on-your-data](https://github.com/Developer1010x/ml-on-your-data/blob/main/docs/use-cases/spam.md) | Adding unlabelled messages made the spam filter worse |
 
 ## Merged upstream
 
