@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="212" viewBox="0 0 420 212" role="img" aria-label="paged-attention-engine: A small LLM inference engine. 1.9×, the throughput, same cache memory.">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08090B"/><stop offset="1" stop-color="#17191E"/></linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DCB870"/><stop offset="1" stop-color="#7FD6FF"/></linearGradient></defs>
+  <style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .bar{transform-origin:132px 0;animation:fill 1.3s cubic-bezier(.2,.7,.2,1) both} @keyframes fill{from{transform:scaleX(0)}} @media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+  <rect x=".75" y=".75" width="418.5" height="210.5" rx="14" fill="url(#bg)" stroke="#4A4433" stroke-width="1.5"/>
+  <rect x="24" y="1" width="56" height="4" rx="2" fill="url(#a)"/>
+  <text x="24" y="38" font-size="18" font-weight="700" fill="#F4F0E7">paged-attention-engine</text>
+  <circle cx="338" cy="33" r="5" fill="#5C9BD1"/><text x="396" y="38" font-size="13" fill="#B3AFA6" text-anchor="end">Python</text>
+  <text x="24" y="60" font-size="14" fill="#B3AFA6">A small LLM inference engine</text>
+  <text x="24" y="108" font-size="34" font-weight="800" fill="#DCB870">1.9×</text>
+  <text x="24" y="129" font-size="13" fill="#B3AFA6">the throughput, same cache memory</text>
+  <text x="24" y="154" font-size="13" fill="#B3AFA6">Static batching</text><rect x="132" y="142" width="200" height="14" rx="7" fill="#1C1F25"/><rect class="bar" style="animation-delay:0.30s" x="132" y="142" width="105" height="14" rx="7" fill="#4A4433"/><text x="344" y="154" font-size="13" font-weight="600" fill="#F4F0E7">237 tok/s</text><text x="24" y="182" font-size="13" fill="#B3AFA6">This engine</text><rect x="132" y="170" width="200" height="14" rx="7" fill="#1C1F25"/><rect class="bar" style="animation-delay:0.65s" x="132" y="170" width="200" height="14" rx="7" fill="#DCB870"/><text x="344" y="182" font-size="13" font-weight="600" fill="#F4F0E7">450 tok/s</text>
+</svg>
