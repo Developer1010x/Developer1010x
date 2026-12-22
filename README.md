@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Narayana. Prajwall Narayana. I build AI systems. I run what I ship." width="100%">
+<img src="assets/banner.svg" alt="Prajwall Narayana. I build AI systems. I run what I ship." width="100%">
 
 <br>
 
