@@ -10,9 +10,9 @@
 
 </div>
 
-I build LLM systems and the infrastructure that runs them. Until November 2026 I was an AI Engineer on the founding team at Colligence Research, where I built multi-agent workflows over MCP and owned CI/CD, infrastructure as code with OpenTofu and Ansible, monitoring and incident response.
+I build LLM agents, retrieval systems and the infrastructure that runs them. I am an AI Research Engineer, currently at Arkpetals (AI agents, RAG and backend infrastructure), after a contract at Silora Pay on AI agents, RAG and preventing hallucinations in AI for banking. Before that I spent a year on the founding team at Colligence Research.
 
-**Open to AI platform and infrastructure roles:** [sprajwalln@gmail.com](mailto:sprajwalln@gmail.com)
+**Joining the University of Liverpool in Feb 2027 for the MSc in Advanced Data Science and Artificial Intelligence; open to part-time and research assistant roles during the course, and full-time AI engineering, LLM platform and MLOps roles after it. Email:** [sprajwalln@gmail.com](mailto:sprajwalln@gmail.com)
 
 ## Selected projects
 
@@ -27,7 +27,9 @@ I build LLM systems and the infrastructure that runs them. Until November 2026 I
 
 </div>
 
-The speeds were measured with GPT-2 small on a laptop. OpenPlay is at version 1.0.0, with builds for Linux, macOS, Windows and Android.
+paged-attention-engine speeds were measured with GPT-2 small on a laptop.
+
+OpenPlay is at version 1.0.0, with builds for Linux, macOS, Windows and Android.
 
 **Try the model:** [k8s-manifest-llm on Hugging Face](https://huggingface.co/Developer1010x/k8s-manifest-llm-1.5b), with a beginner's guide.
 
