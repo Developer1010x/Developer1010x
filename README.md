@@ -21,13 +21,13 @@ I build LLM systems and the infrastructure that runs them. Until November 2026 I
 <a href="https://github.com/Developer1010x/k8s-manifest-llm"><img src="assets/card-k8s-manifest-llm.svg" alt="k8s-manifest-llm: turns English into Kubernetes manifests. A LoRA fine-tune raised fully correct answers from 22.9% to 56.2% on 192 unseen prompts." width="410"></a>
 <a href="https://github.com/Developer1010x/paged-attention-engine"><img src="assets/card-paged-attention-engine.svg" alt="paged-attention-engine: a small LLM inference engine. 450 against 237 tokens per second for static batching with the same cache memory, GPT-2 small on a laptop." width="410"></a>
 <a href="https://github.com/Developer1010x/colbert-rag"><img src="assets/card-colbert-rag.svg" alt="colbert-rag: ColBERT retrieval. SciFact nDCG@10 of 0.692, against 0.693 in the paper." width="410"></a>
-<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-open-play.svg" alt="OpenPlay: casts a Linux screen over WebRTC, in Rust, built with other contributors. Version 0.2.0, early stage." width="410"></a>
+<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-open-play.svg" alt="OpenPlay: open-source screen sharing between your own devices, in Rust. Version 1.0.0, released December 2026." width="410"></a>
 <a href="https://github.com/Developer1010x/deepfake-detector"><img src="assets/card-deepfake-detector.svg" alt="deepfake-detector: trained without labelled fakes, with explanation maps and its limits shown." width="410"></a>
 <a href="https://github.com/Developer1010x/audiobook-reader"><img src="assets/card-audiobook-reader.svg" alt="Audier: a private audiobook reader for macOS, Windows and Linux. Version 2.1.0." width="410"></a>
 
 </div>
 
-The speeds were measured with GPT-2 small on a laptop. OpenPlay is early: a cast between two separate machines is not yet confirmed.
+The speeds were measured with GPT-2 small on a laptop. OpenPlay is at version 1.0.0, with builds for Linux, macOS, Windows and Android.
 
 **Try the model:** [k8s-manifest-llm on Hugging Face](https://huggingface.co/Developer1010x/k8s-manifest-llm-1.5b), with a beginner's guide.
 
